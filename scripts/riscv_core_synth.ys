@@ -1,0 +1,32 @@
+# Read all processor RTL modules
+
+read_verilog rtl/program_counter.v
+read_verilog rtl/instruction_decoder.v
+read_verilog rtl/control_unit.v
+read_verilog rtl/register_file.v
+read_verilog rtl/immediate_generator.v
+read_verilog rtl/alu_operand_select.v
+read_verilog rtl/alu.v
+read_verilog rtl/branch_decision_unit.v
+read_verilog rtl/next_pc_unit.v
+read_verilog rtl/load_store_unit.v
+read_verilog rtl/writeback_mux.v
+read_verilog rtl/riscv_core.v
+
+# Verify design hierarchy
+hierarchy -check -top riscv_core
+
+# Synthesize complete processor
+synth -top riscv_core -flatten
+
+# Check for structural problems
+check -assert
+
+# Display synthesis statistics
+stat
+
+# Save synthesized Verilog netlist
+write_verilog -noattr synthesis/riscv_core_synth.v
+
+# Save JSON netlist
+write_json synthesis/riscv_core_synth.json

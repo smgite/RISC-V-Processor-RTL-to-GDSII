@@ -1,0 +1,10 @@
+=======================================================
+PROCESSOR NETLIST CONNECTIVITY AUDIT
+=======================================================
+Synthesized cells       : 7196
+Named signal nets       : 7341
+Undriven used nets      : 0
+Unused undriven nets    : 79
+Multiple-driver nets    : 0
+=======================================================
+STRUCTURAL CONNECTIVITY AUDIT PASSED

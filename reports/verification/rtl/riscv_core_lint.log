@@ -1,0 +1,18 @@
+%Warning-UNUSEDSIGNAL: rtl/riscv_core.v:78:10: Signal is not used: 'alu_zero'
+                                             : ... note: In instance 'riscv_core'
+   78 |     wire alu_zero;
+      |          ^~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.018
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: rtl/immediate_generator.v:3:23: Bits of signal are not used: 'instr'[6:0]
+                                                     : ... note: In instance 'riscv_core.u_immediate'
+    3 |     input wire [31:0] instr,
+      |                       ^~~~~
+%Warning-UNUSEDSIGNAL: rtl/next_pc_unit.v:16:17: Bits of signal are not used: 'jalr_sum'[0]
+                                               : ... note: In instance 'riscv_core.u_next_pc'
+   16 |     wire [31:0] jalr_sum;
+      |                 ^~~~~~~~
+%Warning-UNUSEDSIGNAL: rtl/load_store_unit.v:21:17: Bits of signal are not used: 'shifted_rdata'[31:16]
+                                                  : ... note: In instance 'riscv_core.u_lsu'
+   21 |     wire [31:0] shifted_rdata;
+      |                 ^~~~~~~~~~~~~

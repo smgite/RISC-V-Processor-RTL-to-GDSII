@@ -1,0 +1,400 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Startpoint: instr[21] (input port clocked by core_clk)
+Endpoint: mem_req (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock core_clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.000000    2.000000 v input external delay
+     2    0.004446    0.150000    0.000000    2.000000 v instr[21] (in)
+                                                         instr[21] (net)
+                      0.150122    0.000061    2.000061 v hold86/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     1    0.004565    0.061408    0.608203    2.608264 v hold86/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                                         net275 (net)
+                      0.061408    0.000088    2.608353 v input14/A (sky130_fd_sc_hd__buf_6)
+     5    0.027976    0.039132    0.138714    2.747067 v input14/X (sky130_fd_sc_hd__buf_6)
+                                                         net14 (net)
+                      0.039150    0.000886    2.747953 v max_cap183/A (sky130_fd_sc_hd__buf_6)
+     4    0.025951    0.037639    0.127465    2.875418 v max_cap183/X (sky130_fd_sc_hd__buf_6)
+                                                         net183 (net)
+                      0.037756    0.001768    2.877186 v wire1951/A (sky130_fd_sc_hd__buf_2)
+     8    0.038873    0.096537    0.184346    3.061532 v wire1951/X (sky130_fd_sc_hd__buf_2)
+                                                         net2707 (net)
+                      0.096615    0.002502    3.064034 v max_length1949/A (sky130_fd_sc_hd__clkbuf_2)
+     3    0.023798    0.095626    0.181814    3.245847 v max_length1949/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2705 (net)
+                      0.095669    0.001883    3.247731 v wire1948/A (sky130_fd_sc_hd__clkbuf_2)
+     6    0.030273    0.118591    0.199213    3.446944 v wire1948/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2704 (net)
+                      0.118634    0.002113    3.449056 v wire1947/A (sky130_fd_sc_hd__clkbuf_2)
+     5    0.026833    0.106363    0.200131    3.649188 v wire1947/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2703 (net)
+                      0.106407    0.002002    3.651190 v wire1945/A (sky130_fd_sc_hd__clkbuf_2)
+     5    0.027569    0.109054    0.196420    3.847610 v wire1945/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2701 (net)
+                      0.109081    0.001664    3.849273 v max_length1944/A (sky130_fd_sc_hd__clkbuf_2)
+     4    0.018257    0.075867    0.172741    4.022015 v max_length1944/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2700 (net)
+                      0.075872    0.000652    4.022667 v max_length1943/A (sky130_fd_sc_hd__buf_2)
+     6    0.031183    0.083178    0.187586    4.210252 v max_length1943/X (sky130_fd_sc_hd__buf_2)
+                                                         net2699 (net)
+                      0.083200    0.001290    4.211542 v _06127_/A (sky130_fd_sc_hd__inv_2)
+     2    0.018499    0.090759    0.106924    4.318466 ^ _06127_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _01125_ (net)
+                      0.090767    0.000666    4.319132 ^ wire1884/A (sky130_fd_sc_hd__buf_2)
+     7    0.035860    0.177992    0.219567    4.538698 ^ wire1884/X (sky130_fd_sc_hd__buf_2)
+                                                         net2640 (net)
+                      0.178079    0.002037    4.540735 ^ wire1883/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     3    0.017894    0.195653    0.232698    4.773433 ^ wire1883/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2639 (net)
+                      0.195659    0.000941    4.774374 ^ _06136_/A (sky130_fd_sc_hd__buf_2)
+     7    0.027766    0.140611    0.224798    4.999172 ^ _06136_/X (sky130_fd_sc_hd__buf_2)
+                                                         _01134_ (net)
+                      0.140615    0.000927    5.000099 ^ max_length1732/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     2    0.021848    0.232442    0.250631    5.250730 ^ max_length1732/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2488 (net)
+                      0.232461    0.001715    5.252445 ^ wire1731/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     3    0.018393    0.200501    0.246939    5.499384 ^ wire1731/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2487 (net)
+                      0.200582    0.001166    5.500549 ^ _06137_/A (sky130_fd_sc_hd__clkbuf_1)
+     1    0.007522    0.097242    0.150657    5.651206 ^ _06137_/X (sky130_fd_sc_hd__clkbuf_1)
+                                                         _01135_ (net)
+                      0.097242    0.000371    5.651577 ^ wire1500/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     2    0.018196    0.198186    0.214778    5.866356 ^ wire1500/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2256 (net)
+                      0.198202    0.001422    5.867778 ^ wire1498/A (sky130_fd_sc_hd__buf_1)
+     1    0.011860    0.146270    0.184943    6.052721 ^ wire1498/X (sky130_fd_sc_hd__buf_1)
+                                                         net2254 (net)
+                      0.146270    0.000528    6.053249 ^ wire1497/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.020536    0.117839    0.191362    6.244611 ^ wire1497/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2253 (net)
+                      0.117850    0.001259    6.245870 ^ _06181_/A (sky130_fd_sc_hd__and3_2)
+     3    0.015159    0.097187    0.233667    6.479537 ^ _06181_/X (sky130_fd_sc_hd__and3_2)
+                                                         _01179_ (net)
+                      0.097187    0.000195    6.479732 ^ _06182_/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.008582    0.108700    0.141177    6.620908 ^ _06182_/X (sky130_fd_sc_hd__clkbuf_1)
+                                                         _01180_ (net)
+                      0.108700    0.000176    6.621084 ^ max_length1356/A (sky130_fd_sc_hd__buf_1)
+     1    0.018723    0.224917    0.224587    6.845671 ^ max_length1356/X (sky130_fd_sc_hd__buf_1)
+                                                         net2112 (net)
+                      0.224929    0.001419    6.847090 ^ wire1355/A (sky130_fd_sc_hd__clkbuf_2)
+     3    0.024334    0.138226    0.225652    7.072742 ^ wire1355/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net2111 (net)
+                      0.138239    0.001435    7.074177 ^ wire1354/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     3    0.023306    0.245848    0.259903    7.334081 ^ wire1354/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2110 (net)
+                      0.245858    0.001317    7.335397 ^ wire1353/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     2    0.023190    0.245126    0.280714    7.616111 ^ wire1353/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2109 (net)
+                      0.245152    0.002045    7.618156 ^ _06261_/A (sky130_fd_sc_hd__buf_6)
+     2    0.018462    0.050700    0.155132    7.773288 ^ _06261_/X (sky130_fd_sc_hd__buf_6)
+                                                         _01259_ (net)
+                      0.050729    0.001112    7.774400 ^ wire1345/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     3    0.025346    0.264548    0.245545    8.019945 ^ wire1345/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2101 (net)
+                      0.264574    0.002128    8.022073 ^ wire1344/A (sky130_fd_sc_hd__buf_1)
+     2    0.018895    0.225861    0.249776    8.271850 ^ wire1344/X (sky130_fd_sc_hd__buf_1)
+                                                         net2100 (net)
+                      0.225872    0.001340    8.273190 ^ wire1343/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     2    0.025825    0.269183    0.294282    8.567472 ^ wire1343/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2099 (net)
+                      0.269188    0.000957    8.568428 ^ wire1339/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     2    0.020582    0.221102    0.268592    8.837020 ^ wire1339/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net2095 (net)
+                      0.221113    0.001258    8.838278 ^ _07723_/B1 (sky130_fd_sc_hd__a31o_1)
+     1    0.019687    0.194672    0.242234    9.080512 ^ _07723_/X (sky130_fd_sc_hd__a31o_1)
+                                                         _02721_ (net)
+                      0.194749    0.001555    9.082067 ^ wire1216/A (sky130_fd_sc_hd__buf_1)
+     1    0.015895    0.192211    0.216154    9.298222 ^ wire1216/X (sky130_fd_sc_hd__buf_1)
+                                                         net1972 (net)
+                      0.192221    0.001160    9.299381 ^ wire1215/A (sky130_fd_sc_hd__clkbuf_2)
+     3    0.022075    0.126286    0.208814    9.508195 ^ wire1215/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net1971 (net)
+                      0.126302    0.001442    9.509637 ^ _07726_/A0 (sky130_fd_sc_hd__mux2_1)
+     1    0.019259    0.176991    0.246114    9.755752 ^ _07726_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _02724_ (net)
+                      0.177018    0.001359    9.757110 ^ wire1099/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.021654    0.123980    0.203159    9.960269 ^ wire1099/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net1855 (net)
+                      0.124004    0.001721    9.961990 ^ _07727_/A (sky130_fd_sc_hd__inv_2)
+     2    0.007132    0.036969    0.052128   10.014119 v _07727_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _02725_ (net)
+                      0.036969    0.000178   10.014297 v _07729_/B (sky130_fd_sc_hd__or2_1)
+     2    0.006523    0.064998    0.222061   10.236358 v _07729_/X (sky130_fd_sc_hd__or2_1)
+                                                         _02727_ (net)
+                      0.064998    0.000128   10.236485 v _07730_/B (sky130_fd_sc_hd__and2_1)
+     5    0.012847    0.076271    0.202062   10.438548 v _07730_/X (sky130_fd_sc_hd__and2_1)
+                                                         _02728_ (net)
+                      0.076271    0.000340   10.438889 v _07788_/B1 (sky130_fd_sc_hd__a211o_1)
+     4    0.012274    0.089588    0.324993   10.763882 v _07788_/X (sky130_fd_sc_hd__a211o_1)
+                                                         _02786_ (net)
+                      0.089588    0.000439   10.764320 v _07796_/A1 (sky130_fd_sc_hd__a2111o_1)
+     2    0.011561    0.101771    0.426717   11.191038 v _07796_/X (sky130_fd_sc_hd__a2111o_1)
+                                                         _02794_ (net)
+                      0.101772    0.000576   11.191614 v _08007_/A2 (sky130_fd_sc_hd__a21o_1)
+     4    0.023547    0.118788    0.275651   11.467265 v _08007_/X (sky130_fd_sc_hd__a21o_1)
+                                                         _03005_ (net)
+                      0.118828    0.002021   11.469285 v _08020_/A1 (sky130_fd_sc_hd__a21o_1)
+     3    0.020154    0.104391    0.248712   11.717998 v _08020_/X (sky130_fd_sc_hd__a21o_1)
+                                                         _03018_ (net)
+                      0.104416    0.001534   11.719531 v _08027_/A2 (sky130_fd_sc_hd__a2111oi_1)
+     1    0.002295    0.292541    0.379265   12.098796 ^ _08027_/Y (sky130_fd_sc_hd__a2111oi_1)
+                                                         _03025_ (net)
+                      0.292541    0.000044   12.098840 ^ wire917/A (sky130_fd_sc_hd__buf_1)
+     3    0.014900    0.180671    0.221593   12.320433 ^ wire917/X (sky130_fd_sc_hd__buf_1)
+                                                         net1673 (net)
+                      0.180672    0.000775   12.321208 ^ _08028_/A3 (sky130_fd_sc_hd__o32a_2)
+     4    0.016312    0.095869    0.214865   12.536074 ^ _08028_/X (sky130_fd_sc_hd__o32a_2)
+                                                         _03026_ (net)
+                      0.095869    0.000494   12.536568 ^ _08135_/A3 (sky130_fd_sc_hd__o31ai_2)
+     2    0.007438    0.068770    0.077160   12.613728 v _08135_/Y (sky130_fd_sc_hd__o31ai_2)
+                                                         _03133_ (net)
+                      0.068770    0.000177   12.613904 v max_length900/A (sky130_fd_sc_hd__clkbuf_2)
+     6    0.032111    0.125190    0.191986   12.805890 v max_length900/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net1656 (net)
+                      0.125245    0.002427   12.808316 v _08236_/A1 (sky130_fd_sc_hd__o21ai_1)
+     1    0.004498    0.126805    0.176123   12.984440 ^ _08236_/Y (sky130_fd_sc_hd__o21ai_1)
+                                                         _03234_ (net)
+                      0.126805    0.000153   12.984592 ^ _08240_/A1 (sky130_fd_sc_hd__a21o_2)
+     4    0.023035    0.122205    0.205889   13.190481 ^ _08240_/X (sky130_fd_sc_hd__a21o_2)
+                                                         _03238_ (net)
+                      0.122226    0.001606   13.192087 ^ _08350_/B (sky130_fd_sc_hd__and4b_1)
+     1    0.013485    0.149306    0.274403   13.466490 ^ _08350_/X (sky130_fd_sc_hd__and4b_1)
+                                                         _03348_ (net)
+                      0.149309    0.000965   13.467455 ^ _08351_/A (sky130_fd_sc_hd__clkbuf_2)
+     8    0.020200    0.116098    0.191106   13.658561 ^ _08351_/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         _03349_ (net)
+                      0.116100    0.000674   13.659235 ^ _08352_/A (sky130_fd_sc_hd__buf_2)
+    10    0.034324    0.170956    0.223897   13.883132 ^ _08352_/X (sky130_fd_sc_hd__buf_2)
+                                                         _03350_ (net)
+                      0.171051    0.002165   13.885298 ^ _08353_/A (sky130_fd_sc_hd__buf_1)
+     3    0.016834    0.203012    0.220491   14.105789 ^ _08353_/X (sky130_fd_sc_hd__buf_1)
+                                                         _03351_ (net)
+                      0.203012    0.000373   14.106162 ^ wire735/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+     4    0.025591    0.267049    0.287698   14.393860 ^ wire735/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+                                                         net1491 (net)
+                      0.267072    0.002031   14.395891 ^ wire734/A (sky130_fd_sc_hd__clkbuf_2)
+     5    0.029680    0.166164    0.255509   14.651400 ^ wire734/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net1490 (net)
+                      0.166202    0.002459   14.653859 ^ _08354_/A (sky130_fd_sc_hd__clkbuf_2)
+     4    0.018018    0.104982    0.187559   14.841418 ^ _08354_/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         _03352_ (net)
+                      0.104982    0.000339   14.841758 ^ max_length190/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.019312    0.111191    0.174412   15.016171 ^ max_length190/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net946 (net)
+                      0.111196    0.000888   15.017058 ^ wire189/A (sky130_fd_sc_hd__clkbuf_2)
+     6    0.032553    0.180364    0.223928   15.240986 ^ wire189/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net945 (net)
+                      0.180418    0.002593   15.243579 ^ _08355_/B1 (sky130_fd_sc_hd__o21a_1)
+     1    0.011626    0.118726    0.204070   15.447649 ^ _08355_/X (sky130_fd_sc_hd__o21a_1)
+                                                         net132 (net)
+                      0.118726    0.000437   15.448086 ^ wire2/A (sky130_fd_sc_hd__clkbuf_1)
+     1    0.010540    0.131184    0.162364   15.610450 ^ wire2/X (sky130_fd_sc_hd__clkbuf_1)
+                                                         net763 (net)
+                      0.131185    0.000600   15.611051 ^ wire1/A (sky130_fd_sc_hd__buf_1)
+     1    0.013980    0.170549    0.191884   15.802935 ^ wire1/X (sky130_fd_sc_hd__buf_1)
+                                                         net762 (net)
+                      0.170558    0.001050   15.803985 ^ output132/A (sky130_fd_sc_hd__buf_4)
+     1    0.050698    0.145619    0.228280   16.032265 ^ output132/X (sky130_fd_sc_hd__buf_4)
+                                                         mem_req (net)
+                      0.145623    0.000998   16.033262 ^ mem_req (out)
+                                             16.033262   data arrival time
+
+                                 33.333000   33.333000   clock core_clk (rise edge)
+                                  0.000000   33.333000   clock network delay (propagated)
+                                 -0.250000   33.083000   clock uncertainty
+                                  0.000000   33.083000   clock reconvergence pessimism
+                                 -2.000000   31.082998   output external delay
+                                             31.082998   data required time
+---------------------------------------------------------------------------------------------
+                                             31.082998   data required time
+                                            -16.033262   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.049736   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 142 unannotated drivers.
+ clkload0/Y
+ clkload1/X
+ clkload10/X
+ clkload100/X
+ clkload101/Y
+ clkload102/X
+ clkload103/X
+ clkload104/Y
+ clkload105/X
+ clkload106/X
+ clkload107/X
+ clkload108/X
+ clkload109/X
+ clkload11/X
+ clkload110/Y
+ clkload111/X
+ clkload112/X
+ clkload113/X
+ clkload114/Y
+ clkload115/Y
+ clkload116/Y
+ clkload117/Y
+ clkload118/Y
+ clkload119/X
+ clkload12/X
+ clkload120/Y
+ clkload121/Y
+ clkload122/X
+ clkload123/Y
+ clkload124/X
+ clkload125/Y
+ clkload126/X
+ clkload127/X
+ clkload128/Y
+ clkload129/Y
+ clkload13/X
+ clkload130/Y
+ clkload131/Y
+ clkload132/Y
+ clkload133/X
+ clkload134/Y
+ clkload135/Y
+ clkload136/Y
+ clkload137/X
+ clkload138/Y
+ clkload139/X
+ clkload14/X
+ clkload15/X
+ clkload16/X
+ clkload17/X
+ clkload18/Y
+ clkload19/Y
+ clkload2/X
+ clkload20/Y
+ clkload21/Y
+ clkload22/Y
+ clkload23/X
+ clkload24/Y
+ clkload25/X
+ clkload26/Y
+ clkload27/X
+ clkload28/Y
+ clkload29/Y
+ clkload3/X
+ clkload30/Y
+ clkload31/Y
+ clkload32/Y
+ clkload33/Y
+ clkload34/Y
+ clkload35/Y
+ clkload36/Y
+ clkload37/Y
+ clkload38/Y
+ clkload39/Y
+ clkload4/X
+ clkload40/Y
+ clkload41/Y
+ clkload42/X
+ clkload43/X
+ clkload44/X
+ clkload45/X
+ clkload46/X
+ clkload47/Y
+ clkload48/Y
+ clkload49/X
+ clkload5/Y
+ clkload50/X
+ clkload51/X
+ clkload52/Y
+ clkload53/X
+ clkload54/Y
+ clkload55/X
+ clkload56/Y
+ clkload57/X
+ clkload58/Y
+ clkload59/X
+ clkload6/Y
+ clkload60/Y
+ clkload61/X
+ clkload62/Y
+ clkload63/Y
+ clkload64/X
+ clkload65/Y
+ clkload66/Y
+ clkload67/Y
+ clkload68/X
+ clkload69/X
+ clkload7/Y
+ clkload70/Y
+ clkload71/Y
+ clkload72/Y
+ clkload73/Y
+ clkload74/Y
+ clkload75/Y
+ clkload76/X
+ clkload77/Y
+ clkload78/X
+ clkload79/Y
+ clkload8/Y
+ clkload80/Y
+ clkload81/Y
+ clkload82/Y
+ clkload83/Y
+ clkload84/Y
+ clkload85/Y
+ clkload86/Y
+ clkload87/Y
+ clkload88/Y
+ clkload89/Y
+ clkload9/X
+ clkload90/Y
+ clkload91/Y
+ clkload92/Y
+ clkload93/X
+ clkload94/X
+ clkload95/Y
+ clkload96/Y
+ clkload97/X
+ clkload98/Y
+ clkload99/Y
+ riscv_core_188/HI
+ riscv_core_189/HI
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 2 unconstrained endpoints.
+  mem_addr[0]
+  mem_addr[1]

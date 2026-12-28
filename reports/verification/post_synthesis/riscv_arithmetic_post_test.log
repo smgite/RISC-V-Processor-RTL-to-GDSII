@@ -1,0 +1,62 @@
+VCD info: dumpfile simulation/post_synth/riscv_arithmetic_post.vcd opened for output.
+Cycle=1 PC=00000000 Instr=fff00093 ALU=fffffffZ WB=ffffffff
+Cycle=2 PC=00000004 Instr=00100113 ALU=0000000Z WB=00000001
+Cycle=3 PC=00000008 Instr=800001b7 ALU=8000000Z WB=80000000
+Cycle=4 PC=0000000c Instr=0020a233 ALU=0000000Z WB=00000001
+Cycle=5 PC=00000010 Instr=0020b2b3 ALU=0000000Z WB=00000000
+Cycle=6 PC=00000014 Instr=0000a313 ALU=0000000Z WB=00000001
+Cycle=7 PC=00000018 Instr=0010b393 ALU=0000000Z WB=00000000
+Cycle=8 PC=0000001c Instr=00211433 ALU=0000000Z WB=00000002
+Cycle=9 PC=00000020 Instr=0021d4b3 ALU=4000000Z WB=40000000
+Cycle=10 PC=00000024 Instr=4021d533 ALU=c000000Z WB=c0000000
+Cycle=11 PC=00000028 Instr=0041d593 ALU=0800000Z WB=08000000
+Cycle=12 PC=0000002c Instr=4041d613 ALU=f800000Z WB=f8000000
+Cycle=13 PC=00000030 Instr=0ff0f693 ALU=000000fZ WB=000000ff
+Cycle=14 PC=00000034 Instr=05506713 ALU=0000005Z WB=00000055
+Cycle=15 PC=00000038 Instr=fff0c793 ALU=0000000Z WB=00000000
+Cycle=16 PC=0000003c Instr=00208833 ALU=0000000Z WB=00000000
+Cycle=17 PC=00000040 Instr=402008b3 ALU=fffffffZ WB=ffffffff
+Cycle=18 PC=00000044 Instr=01f11913 ALU=8000000Z WB=80000000
+Cycle=19 PC=00000048 Instr=003189b3 ALU=0000000Z WB=00000000
+Cycle=20 PC=0000004c Instr=01f0da13 ALU=0000000Z WB=00000001
+Cycle=21 PC=00000050 Instr=ffffffff ALU=xxxxxxxX WB=xxxxxxxx
+==============================
+PROCESSOR VERIFICATION
+==============================
+PASS: ADDI negative x1 | value=ffffffff
+PASS: ADDI positive x2 | value=00000001
+PASS: LUI x3 | value=80000000
+PASS: SLT x4 | value=00000001
+PASS: SLTU x5 | value=00000000
+PASS: SLTI x6 | value=00000001
+PASS: SLTIU x7 | value=00000000
+PASS: SLL x8 | value=00000002
+PASS: SRL x9 | value=40000000
+PASS: SRA x10 | value=c0000000
+PASS: SRLI x11 | value=08000000
+PASS: SRAI x12 | value=f8000000
+PASS: ANDI x13 | value=000000ff
+PASS: ORI x14 | value=00000055
+PASS: XORI x15 | value=00000000
+PASS: ADD wraparound x16 | value=00000000
+PASS: SUB negative x17 | value=ffffffff
+PASS: SLLI maximum shift x18 | value=80000000
+PASS: ADD overflow x19 | value=00000000
+PASS: SRLI maximum shift x20 | value=00000001
+PASS: Halted | value=00000001
+PASS: Fault code | value=00000001
+PASS: Final PC | value=00000050
+PASS: Execution attempts | value=00000015
+PASS: Memory unchanged | value=00000000
+PASS: PC remains halted | value=00000050
+PASS: All registers preserved | value=00000001
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+==============================
+EXTENDED ARITHMETIC TEST RESULTS
+==============================
+Passed : 29
+Failed : 0
+Total  : 29
+ALL TESTS PASSED
+tb/post_synth/riscv_arithmetic_post_tb.sv:415: $finish called at 520000 (1ps)

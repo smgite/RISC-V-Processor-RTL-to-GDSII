@@ -1,0 +1,37 @@
+VCD info: dumpfile simulation/final_gate_level/riscv_final.vcd opened for output.
+PASS: Reset PC = 00000000
+PASS: Reset halted = 00000000
+PASS: Reset fault = 00000000
+Cycle=1 PC=00000000 Instr=00a00093
+Cycle=2 PC=00000004 Instr=01400113
+Cycle=3 PC=00000008 Instr=002081b3
+STORE: address=00000000 data=0000001e strobe=1111
+Cycle=4 PC=0000000c Instr=00302023
+Cycle=5 PC=00000010 Instr=00002203
+Cycle=6 PC=00000014 Instr=00520293
+Cycle=7 PC=00000018 Instr=00502223
+STORE: address=00000004 data=00000023 strobe=1111
+Cycle=8 PC=0000001c Instr=ffffffff
+===== FINAL CHECKS =====
+PASS: Addition and store = 0000001e
+PASS: Load and addition = 00000023
+PASS: No post-halt store = 00000000
+PASS: Total memory writes = 00000002
+PASS: Halted = 00000001
+PASS: Illegal instruction fault = 00000001
+PASS: Final PC = 0000001c
+PASS: Memory request disabled = 00000000
+PASS: Memory write disabled = 00000000
+PASS: Word-aligned memory address = 00000000
+PASS: PC remains halted = 0000001c
+PASS: No additional writes = 00000002
+PASS: Reset recovery PC = 00000000
+PASS: Reset recovery halt = 00000000
+PASS: Reset recovery fault = 00000000
+==============================
+FINAL SKY130 GATE LEVEL RESULT
+Passed : 18
+Failed : 0
+Total  : 18
+ALL TESTS PASSED
+tb/final_gate_level/riscv_final_tb.sv:216: $finish called at 1066688 (1ps)

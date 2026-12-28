@@ -1,0 +1,18 @@
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 10991, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_TAPCELL_ROW_0_424.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 48105, module sky130_ef_sc_hd__decap_12 not found. Creating black box for FILLER_0_3.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 48107, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_27.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 51561, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_25_390.
+===== CLOCK VERIFICATION =====
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                 33.33        0.00     16.67
+===== TIMING COVERAGE =====
+Warning: There are 2 unconstrained endpoints.
+  mem_addr[0]
+  mem_addr[1]
+===== REGISTER OUTPUT PINS =====
+Count: 1028
+===== REGISTER DATA PINS =====
+Count: 1028
+===== REGISTER TO REGISTER SETUP =====
+Error: final_r2r_sta.tcl line 45, report_checks -group_path_count is not a known keyword or flag.

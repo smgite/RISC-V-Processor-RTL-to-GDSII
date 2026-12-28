@@ -1,0 +1,901 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2024  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)
+Loaded SDC plugin
+
+-- Executing script file `scripts/riscv_core_architecture.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/program_counter.v
+Parsing Verilog input from `rtl/program_counter.v' to AST representation.
+Generating RTLIL representation for module `\program_counter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/instruction_decoder.v
+Parsing Verilog input from `rtl/instruction_decoder.v' to AST representation.
+Generating RTLIL representation for module `\instruction_decoder'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/control_unit.v
+Parsing Verilog input from `rtl/control_unit.v' to AST representation.
+Generating RTLIL representation for module `\control_unit'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/register_file.v
+Parsing Verilog input from `rtl/register_file.v' to AST representation.
+Generating RTLIL representation for module `\register_file'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/immediate_generator.v
+Parsing Verilog input from `rtl/immediate_generator.v' to AST representation.
+Generating RTLIL representation for module `\immediate_generator'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/alu_operand_select.v
+Parsing Verilog input from `rtl/alu_operand_select.v' to AST representation.
+Generating RTLIL representation for module `\alu_operand_select'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: rtl/alu.v
+Parsing Verilog input from `rtl/alu.v' to AST representation.
+Generating RTLIL representation for module `\alu'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: rtl/branch_decision_unit.v
+Parsing Verilog input from `rtl/branch_decision_unit.v' to AST representation.
+Generating RTLIL representation for module `\branch_decision_unit'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: rtl/next_pc_unit.v
+Parsing Verilog input from `rtl/next_pc_unit.v' to AST representation.
+Generating RTLIL representation for module `\next_pc_unit'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: rtl/load_store_unit.v
+Parsing Verilog input from `rtl/load_store_unit.v' to AST representation.
+Generating RTLIL representation for module `\load_store_unit'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: rtl/writeback_mux.v
+Parsing Verilog input from `rtl/writeback_mux.v' to AST representation.
+Generating RTLIL representation for module `\writeback_mux'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: rtl/riscv_core.v
+Parsing Verilog input from `rtl/riscv_core.v' to AST representation.
+Generating RTLIL representation for module `\riscv_core'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \riscv_core
+Used module:     \writeback_mux
+Used module:     \load_store_unit
+Used module:     \next_pc_unit
+Used module:     \branch_decision_unit
+Used module:     \alu
+Used module:     \alu_operand_select
+Used module:     \immediate_generator
+Used module:     \register_file
+Used module:     \control_unit
+Used module:     \instruction_decoder
+Used module:     \program_counter
+
+13.2. Analyzing design hierarchy..
+Top module:  \riscv_core
+Used module:     \writeback_mux
+Used module:     \load_store_unit
+Used module:     \next_pc_unit
+Used module:     \branch_decision_unit
+Used module:     \alu
+Used module:     \alu_operand_select
+Used module:     \immediate_generator
+Used module:     \register_file
+Used module:     \control_unit
+Used module:     \instruction_decoder
+Used module:     \program_counter
+Removed 0 unused modules.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/riscv_core.v:360$94 in module riscv_core.
+Marked 4 switch rules as full_case in process $proc$rtl/riscv_core.v:298$77 in module riscv_core.
+Marked 1 switch rules as full_case in process $proc$rtl/writeback_mux.v:15$76 in module writeback_mux.
+Marked 10 switch rules as full_case in process $proc$rtl/load_store_unit.v:32$63 in module load_store_unit.
+Marked 4 switch rules as full_case in process $proc$rtl/next_pc_unit.v:28$59 in module next_pc_unit.
+Marked 2 switch rules as full_case in process $proc$rtl/branch_decision_unit.v:10$50 in module branch_decision_unit.
+Marked 1 switch rules as full_case in process $proc$rtl/alu.v:10$36 in module alu.
+Marked 1 switch rules as full_case in process $proc$rtl/alu_operand_select.v:19$34 in module alu_operand_select.
+Marked 1 switch rules as full_case in process $proc$rtl/immediate_generator.v:14$33 in module immediate_generator.
+Marked 1 switch rules as full_case in process $proc$rtl/register_file.v:20$18 in module register_file.
+Removed 2 dead cases from process $proc$rtl/control_unit.v:50$3 in module control_unit.
+Marked 16 switch rules as full_case in process $proc$rtl/control_unit.v:50$3 in module control_unit.
+Marked 3 switch rules as full_case in process $proc$rtl/program_counter.v:17$2 in module program_counter.
+Removed a total of 2 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 30 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~46 debug messages>
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\riscv_core.$proc$rtl/riscv_core.v:360$94'.
+     1/2: $0\fault_code[2:0]
+     2/2: $0\halted[0:0]
+Creating decoders for process `\riscv_core.$proc$rtl/riscv_core.v:298$77'.
+     1/4: $4\current_fault[2:0]
+     2/4: $3\current_fault[2:0]
+     3/4: $2\current_fault[2:0]
+     4/4: $1\current_fault[2:0]
+Creating decoders for process `\writeback_mux.$proc$rtl/writeback_mux.v:15$76'.
+     1/1: $1\wb_data[31:0]
+Creating decoders for process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+     1/33: $10\misaligned[0:0]
+     2/33: $6\mem_wstrb[3:0]
+     3/33: $6\mem_wdata[31:0]
+     4/33: $9\misaligned[0:0]
+     5/33: $5\mem_wstrb[3:0]
+     6/33: $5\mem_wdata[31:0]
+     7/33: $4\mem_wdata[31:0]
+     8/33: $4\mem_wstrb[3:0]
+     9/33: $5\illegal_access[0:0]
+    10/33: $8\misaligned[0:0]
+    11/33: $4\illegal_access[0:0]
+    12/33: $7\misaligned[0:0]
+    13/33: $3\mem_wstrb[3:0]
+    14/33: $3\mem_wdata[31:0]
+    15/33: $6\misaligned[0:0]
+    16/33: $6\load_data[31:0]
+    17/33: $5\misaligned[0:0]
+    18/33: $5\load_data[31:0]
+    19/33: $4\misaligned[0:0]
+    20/33: $4\load_data[31:0]
+    21/33: $3\load_data[31:0]
+    22/33: $3\illegal_access[0:0]
+    23/33: $3\misaligned[0:0]
+    24/33: $2\illegal_access[0:0]
+    25/33: $2\misaligned[0:0]
+    26/33: $2\load_data[31:0]
+    27/33: $2\mem_wstrb[3:0]
+    28/33: $2\mem_wdata[31:0]
+    29/33: $1\illegal_access[0:0]
+    30/33: $1\misaligned[0:0]
+    31/33: $1\load_data[31:0]
+    32/33: $1\mem_wstrb[3:0]
+    33/33: $1\mem_wdata[31:0]
+Creating decoders for process `\next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+     1/7: $3\redirect[0:0]
+     2/7: $1\instr_misaligned[0:0]
+     3/7: $2\redirect[0:0]
+     4/7: $3\target_addr[31:0]
+     5/7: $2\target_addr[31:0]
+     6/7: $1\redirect[0:0]
+     7/7: $1\target_addr[31:0]
+Creating decoders for process `\branch_decision_unit.$proc$rtl/branch_decision_unit.v:10$50'.
+     1/2: $2\branch_taken[0:0]
+     2/2: $1\branch_taken[0:0]
+Creating decoders for process `\alu.$proc$rtl/alu.v:10$36'.
+     1/1: $1\result[31:0]
+Creating decoders for process `\alu_operand_select.$proc$rtl/alu_operand_select.v:19$34'.
+     1/1: $1\alu_a[31:0]
+Creating decoders for process `\immediate_generator.$proc$rtl/immediate_generator.v:14$33'.
+     1/1: $1\imm[31:0]
+Creating decoders for process `\register_file.$proc$rtl/register_file.v:20$18'.
+     1/3: $1$memwr$\registers$rtl/register_file.v:22$17_EN[31:0]$26
+     2/3: $1$memwr$\registers$rtl/register_file.v:22$17_DATA[31:0]$25
+     3/3: $1$memwr$\registers$rtl/register_file.v:22$17_ADDR[4:0]$24
+Creating decoders for process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+     1/46: $2\wb_sel[1:0]
+     2/46: $2\imm_sel[2:0]
+     3/46: $2\alu_src_b[0:0]
+     4/46: $2\alu_src_a[1:0]
+     5/46: $11\alu_control[3:0]
+     6/46: $2\jalr[0:0]
+     7/46: $2\jump[0:0]
+     8/46: $2\branch[0:0]
+     9/46: $2\mem_write[0:0]
+    10/46: $2\mem_read[0:0]
+    11/46: $2\reg_write[0:0]
+    12/46: $15\illegal_instr[0:0]
+    13/46: $10\alu_control[3:0]
+    14/46: $14\illegal_instr[0:0]
+    15/46: $13\illegal_instr[0:0]
+    16/46: $12\illegal_instr[0:0]
+    17/46: $9\alu_control[3:0]
+    18/46: $11\illegal_instr[0:0]
+    19/46: $8\alu_control[3:0]
+    20/46: $10\illegal_instr[0:0]
+    21/46: $9\illegal_instr[0:0]
+    22/46: $7\alu_control[3:0]
+    23/46: $8\illegal_instr[0:0]
+    24/46: $7\illegal_instr[0:0]
+    25/46: $6\alu_control[3:0]
+    26/46: $6\illegal_instr[0:0]
+    27/46: $5\alu_control[3:0]
+    28/46: $5\illegal_instr[0:0]
+    29/46: $4\alu_control[3:0]
+    30/46: $4\illegal_instr[0:0]
+    31/46: $3\alu_control[3:0]
+    32/46: $3\illegal_instr[0:0]
+    33/46: $2\illegal_instr[0:0]
+    34/46: $2\alu_control[3:0]
+    35/46: $1\illegal_instr[0:0]
+    36/46: $1\alu_control[3:0]
+    37/46: $1\reg_write[0:0]
+    38/46: $1\jalr[0:0]
+    39/46: $1\jump[0:0]
+    40/46: $1\branch[0:0]
+    41/46: $1\wb_sel[1:0]
+    42/46: $1\mem_write[0:0]
+    43/46: $1\mem_read[0:0]
+    44/46: $1\imm_sel[2:0]
+    45/46: $1\alu_src_b[0:0]
+    46/46: $1\alu_src_a[1:0]
+Creating decoders for process `\program_counter.$proc$rtl/program_counter.v:17$2'.
+     1/1: $0\pc[31:0]
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\riscv_core.\current_fault' from process `\riscv_core.$proc$rtl/riscv_core.v:298$77'.
+No latch inferred for signal `\writeback_mux.\wb_data' from process `\writeback_mux.$proc$rtl/writeback_mux.v:15$76'.
+No latch inferred for signal `\load_store_unit.\mem_wdata' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\load_store_unit.\mem_wstrb' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\load_store_unit.\load_data' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\load_store_unit.\mem_req' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\load_store_unit.\misaligned' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\load_store_unit.\illegal_access' from process `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+No latch inferred for signal `\next_pc_unit.\redirect' from process `\next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+No latch inferred for signal `\next_pc_unit.\target_addr' from process `\next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+No latch inferred for signal `\next_pc_unit.\instr_misaligned' from process `\next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+No latch inferred for signal `\branch_decision_unit.\branch_taken' from process `\branch_decision_unit.$proc$rtl/branch_decision_unit.v:10$50'.
+No latch inferred for signal `\alu.\result' from process `\alu.$proc$rtl/alu.v:10$36'.
+No latch inferred for signal `\alu_operand_select.\alu_a' from process `\alu_operand_select.$proc$rtl/alu_operand_select.v:19$34'.
+No latch inferred for signal `\immediate_generator.\imm' from process `\immediate_generator.$proc$rtl/immediate_generator.v:14$33'.
+No latch inferred for signal `\control_unit.\reg_write' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\alu_control' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\alu_src_a' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\alu_src_b' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\imm_sel' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\mem_read' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\mem_write' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\wb_sel' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\branch' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\jump' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\jalr' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+No latch inferred for signal `\control_unit.\illegal_instr' from process `\control_unit.$proc$rtl/control_unit.v:50$3'.
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\riscv_core.\halted' using process `\riscv_core.$proc$rtl/riscv_core.v:360$94'.
+  created $dff cell `$procdff$1106' with positive edge clock.
+Creating register for signal `\riscv_core.\fault_code' using process `\riscv_core.$proc$rtl/riscv_core.v:360$94'.
+  created $dff cell `$procdff$1107' with positive edge clock.
+Creating register for signal `\register_file.$memwr$\registers$rtl/register_file.v:22$17_ADDR' using process `\register_file.$proc$rtl/register_file.v:20$18'.
+  created $dff cell `$procdff$1108' with positive edge clock.
+Creating register for signal `\register_file.$memwr$\registers$rtl/register_file.v:22$17_DATA' using process `\register_file.$proc$rtl/register_file.v:20$18'.
+  created $dff cell `$procdff$1109' with positive edge clock.
+Creating register for signal `\register_file.$memwr$\registers$rtl/register_file.v:22$17_EN' using process `\register_file.$proc$rtl/register_file.v:20$18'.
+  created $dff cell `$procdff$1110' with positive edge clock.
+Creating register for signal `\program_counter.\pc' using process `\program_counter.$proc$rtl/program_counter.v:17$2'.
+  created $dff cell `$procdff$1111' with positive edge clock.
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\riscv_core.$proc$rtl/riscv_core.v:360$94'.
+Removing empty process `riscv_core.$proc$rtl/riscv_core.v:360$94'.
+Found and cleaned up 4 empty switches in `\riscv_core.$proc$rtl/riscv_core.v:298$77'.
+Removing empty process `riscv_core.$proc$rtl/riscv_core.v:298$77'.
+Found and cleaned up 1 empty switch in `\writeback_mux.$proc$rtl/writeback_mux.v:15$76'.
+Removing empty process `writeback_mux.$proc$rtl/writeback_mux.v:15$76'.
+Found and cleaned up 10 empty switches in `\load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+Removing empty process `load_store_unit.$proc$rtl/load_store_unit.v:32$63'.
+Found and cleaned up 4 empty switches in `\next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+Removing empty process `next_pc_unit.$proc$rtl/next_pc_unit.v:28$59'.
+Found and cleaned up 2 empty switches in `\branch_decision_unit.$proc$rtl/branch_decision_unit.v:10$50'.
+Removing empty process `branch_decision_unit.$proc$rtl/branch_decision_unit.v:10$50'.
+Found and cleaned up 1 empty switch in `\alu.$proc$rtl/alu.v:10$36'.
+Removing empty process `alu.$proc$rtl/alu.v:10$36'.
+Found and cleaned up 1 empty switch in `\alu_operand_select.$proc$rtl/alu_operand_select.v:19$34'.
+Removing empty process `alu_operand_select.$proc$rtl/alu_operand_select.v:19$34'.
+Found and cleaned up 1 empty switch in `\immediate_generator.$proc$rtl/immediate_generator.v:14$33'.
+Removing empty process `immediate_generator.$proc$rtl/immediate_generator.v:14$33'.
+Found and cleaned up 1 empty switch in `\register_file.$proc$rtl/register_file.v:20$18'.
+Removing empty process `register_file.$proc$rtl/register_file.v:20$18'.
+Found and cleaned up 16 empty switches in `\control_unit.$proc$rtl/control_unit.v:50$3'.
+Removing empty process `control_unit.$proc$rtl/control_unit.v:50$3'.
+Found and cleaned up 3 empty switches in `\program_counter.$proc$rtl/program_counter.v:17$2'.
+Removing empty process `program_counter.$proc$rtl/program_counter.v:17$2'.
+Cleaned up 46 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_core.
+<suppressed ~1 debug messages>
+Optimizing module writeback_mux.
+<suppressed ~1 debug messages>
+Optimizing module load_store_unit.
+<suppressed ~7 debug messages>
+Optimizing module next_pc_unit.
+<suppressed ~1 debug messages>
+Optimizing module branch_decision_unit.
+<suppressed ~1 debug messages>
+Optimizing module alu.
+<suppressed ~2 debug messages>
+Optimizing module alu_operand_select.
+<suppressed ~1 debug messages>
+Optimizing module immediate_generator.
+<suppressed ~1 debug messages>
+Optimizing module register_file.
+<suppressed ~3 debug messages>
+Optimizing module control_unit.
+<suppressed ~19 debug messages>
+Optimizing module instruction_decoder.
+Optimizing module program_counter.
+
+15. Executing OPT pass (performing simple optimizations).
+
+15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_core.
+Optimizing module writeback_mux.
+Optimizing module load_store_unit.
+Optimizing module next_pc_unit.
+Optimizing module branch_decision_unit.
+Optimizing module alu.
+Optimizing module alu_operand_select.
+Optimizing module immediate_generator.
+Optimizing module register_file.
+Optimizing module control_unit.
+Optimizing module instruction_decoder.
+Optimizing module program_counter.
+
+15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_core'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\writeback_mux'.
+Finding identical cells in module `\load_store_unit'.
+<suppressed ~96 debug messages>
+Finding identical cells in module `\next_pc_unit'.
+Finding identical cells in module `\branch_decision_unit'.
+Finding identical cells in module `\alu'.
+Finding identical cells in module `\alu_operand_select'.
+Finding identical cells in module `\immediate_generator'.
+Finding identical cells in module `\register_file'.
+Finding identical cells in module `\control_unit'.
+<suppressed ~369 debug messages>
+Finding identical cells in module `\instruction_decoder'.
+Finding identical cells in module `\program_counter'.
+Removed a total of 157 cells.
+
+15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$132.
+    dead port 1/2 on $mux $procmux$126.
+    dead port 1/2 on $mux $procmux$123.
+    dead port 1/2 on $mux $procmux$117.
+    dead port 1/2 on $mux $procmux$114.
+    dead port 1/2 on $mux $procmux$111.
+Running muxtree optimizer on module \writeback_mux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \load_store_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$473.
+    dead port 1/2 on $mux $procmux$467.
+    dead port 1/2 on $mux $procmux$406.
+    dead port 2/2 on $mux $procmux$403.
+    dead port 2/2 on $mux $procmux$401.
+    dead port 1/2 on $mux $procmux$391.
+    dead port 2/2 on $mux $procmux$388.
+    dead port 2/2 on $mux $procmux$386.
+    dead port 1/2 on $mux $procmux$461.
+    dead port 1/2 on $mux $procmux$376.
+    dead port 2/2 on $mux $procmux$373.
+    dead port 2/2 on $mux $procmux$371.
+    dead port 1/2 on $mux $procmux$362.
+    dead port 2/2 on $mux $procmux$359.
+    dead port 2/2 on $mux $procmux$357.
+    dead port 1/2 on $mux $procmux$455.
+    dead port 1/2 on $mux $procmux$348.
+    dead port 2/2 on $mux $procmux$345.
+    dead port 2/2 on $mux $procmux$343.
+    dead port 1/2 on $mux $procmux$336.
+    dead port 2/2 on $mux $procmux$333.
+    dead port 2/2 on $mux $procmux$331.
+    dead port 1/2 on $mux $procmux$449.
+    dead port 1/2 on $mux $procmux$324.
+    dead port 1/2 on $mux $procmux$321.
+    dead port 1/2 on $mux $procmux$315.
+    dead port 1/2 on $mux $procmux$312.
+    dead port 1/2 on $mux $procmux$306.
+    dead port 1/2 on $mux $procmux$303.
+    dead port 1/2 on $mux $procmux$297.
+    dead port 1/2 on $mux $procmux$294.
+    dead port 1/2 on $mux $procmux$288.
+    dead port 1/2 on $mux $procmux$285.
+    dead port 2/2 on $mux $procmux$282.
+    dead port 1/2 on $mux $procmux$443.
+    dead port 1/2 on $mux $procmux$275.
+    dead port 1/2 on $mux $procmux$272.
+    dead port 2/2 on $mux $procmux$269.
+    dead port 2/2 on $mux $procmux$440.
+    dead port 1/2 on $mux $procmux$261.
+    dead port 1/2 on $mux $procmux$258.
+    dead port 2/2 on $mux $procmux$255.
+    dead port 1/2 on $mux $procmux$432.
+    dead port 1/2 on $mux $procmux$247.
+    dead port 1/2 on $mux $procmux$244.
+    dead port 2/2 on $mux $procmux$241.
+    dead port 2/2 on $mux $procmux$429.
+    dead port 1/2 on $mux $procmux$233.
+    dead port 1/2 on $mux $procmux$230.
+    dead port 2/2 on $mux $procmux$227.
+    dead port 2/2 on $mux $procmux$225.
+    dead port 1/2 on $mux $procmux$217.
+    dead port 1/2 on $mux $procmux$214.
+    dead port 2/2 on $mux $procmux$211.
+    dead port 2/2 on $mux $procmux$209.
+    dead port 1/2 on $mux $procmux$201.
+    dead port 1/2 on $mux $procmux$198.
+    dead port 2/2 on $mux $procmux$195.
+    dead port 2/2 on $mux $procmux$193.
+    dead port 1/2 on $mux $procmux$185.
+    dead port 1/2 on $mux $procmux$182.
+    dead port 2/2 on $mux $procmux$179.
+    dead port 2/2 on $mux $procmux$177.
+    dead port 1/2 on $mux $procmux$170.
+    dead port 1/2 on $mux $procmux$167.
+    dead port 2/2 on $mux $procmux$164.
+    dead port 2/2 on $mux $procmux$162.
+    dead port 1/2 on $mux $procmux$419.
+    dead port 1/2 on $mux $procmux$155.
+    dead port 1/2 on $mux $procmux$152.
+    dead port 2/2 on $mux $procmux$149.
+    dead port 2/2 on $mux $procmux$147.
+    dead port 2/2 on $mux $procmux$416.
+Running muxtree optimizer on module \next_pc_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$512.
+    dead port 1/2 on $mux $procmux$506.
+    dead port 1/2 on $mux $procmux$500.
+Running muxtree optimizer on module \branch_decision_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$529.
+Running muxtree optimizer on module \alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \alu_operand_select..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \immediate_generator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_file..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \control_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$773.
+    dead port 2/2 on $mux $procmux$983.
+    dead port 2/2 on $mux $procmux$754.
+    dead port 2/2 on $mux $procmux$963.
+    dead port 2/2 on $mux $procmux$735.
+    dead port 2/2 on $mux $procmux$961.
+    dead port 2/2 on $mux $procmux$733.
+    dead port 2/2 on $mux $procmux$719.
+    dead port 2/2 on $mux $procmux$717.
+    dead port 2/2 on $mux $procmux$940.
+    dead port 2/2 on $mux $procmux$704.
+    dead port 2/2 on $mux $procmux$702.
+    dead port 2/2 on $mux $procmux$938.
+    dead port 2/2 on $mux $procmux$689.
+    dead port 2/2 on $mux $procmux$687.
+    dead port 1/2 on $mux $procmux$685.
+    dead port 2/2 on $mux $procmux$671.
+    dead port 2/2 on $mux $procmux$917.
+    dead port 2/2 on $mux $procmux$669.
+    dead port 1/2 on $mux $procmux$667.
+    dead port 2/2 on $mux $procmux$653.
+    dead port 2/2 on $mux $procmux$915.
+    dead port 1/2 on $mux $procmux$913.
+    dead port 2/2 on $mux $procmux$891.
+    dead port 2/2 on $mux $procmux$641.
+    dead port 2/2 on $mux $procmux$889.
+    dead port 1/2 on $mux $procmux$887.
+    dead port 2/2 on $mux $procmux$630.
+    dead port 2/2 on $mux $procmux$865.
+    dead port 2/2 on $mux $procmux$863.
+    dead port 2/2 on $mux $procmux$847.
+    dead port 2/2 on $mux $procmux$618.
+    dead port 2/2 on $mux $procmux$845.
+    dead port 2/2 on $mux $procmux$1003.
+    dead port 2/2 on $mux $procmux$787.
+    dead port 2/2 on $mux $procmux$829.
+    dead port 2/2 on $mux $procmux$827.
+    dead port 2/2 on $mux $procmux$606.
+    dead port 1/2 on $mux $procmux$825.
+    dead port 2/2 on $mux $procmux$808.
+    dead port 2/2 on $mux $procmux$806.
+    dead port 1/2 on $mux $procmux$804.
+Running muxtree optimizer on module \instruction_decoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \program_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 125 multiplexer ports.
+<suppressed ~37 debug messages>
+
+15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_core.
+  Optimizing cells in module \writeback_mux.
+  Optimizing cells in module \load_store_unit.
+    New ctrl vector for $pmux cell $procmux$265: $auto$opt_reduce.cc:134:opt_pmux$1114
+    New ctrl vector for $pmux cell $procmux$423: $auto$opt_reduce.cc:134:opt_pmux$1116
+  Optimizing cells in module \load_store_unit.
+  Optimizing cells in module \next_pc_unit.
+  Optimizing cells in module \branch_decision_unit.
+  Optimizing cells in module \alu.
+  Optimizing cells in module \alu_operand_select.
+  Optimizing cells in module \immediate_generator.
+  Optimizing cells in module \register_file.
+    Consolidated identical input bits for $mux cell $procmux$559:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$559_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$559_Y [0]
+      New connections: $procmux$559_Y [31:1] = { $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] $procmux$559_Y [0] }
+  Optimizing cells in module \register_file.
+  Optimizing cells in module \control_unit.
+    New ctrl vector for $pmux cell $procmux$1084: $auto$opt_reduce.cc:134:opt_pmux$1118
+    New ctrl vector for $pmux cell $procmux$974: { $procmux$1002_CMP $procmux$997_CMP $auto$opt_reduce.cc:134:opt_pmux$1120 }
+    New ctrl vector for $pmux cell $procmux$1042: $auto$opt_reduce.cc:134:opt_pmux$1122
+    New ctrl vector for $pmux cell $procmux$1055: { $procmux$1090_CMP $auto$opt_reduce.cc:134:opt_pmux$1124 }
+    New ctrl vector for $pmux cell $procmux$1093: { $procmux$1095_CMP $auto$opt_reduce.cc:134:opt_pmux$1126 }
+    New ctrl vector for $pmux cell $procmux$1006: { $procmux$1033_CMP $procmux$1091_CMP $procmux$1090_CMP $procmux$1089_CMP $procmux$1081_CMP $procmux$1087_CMP $auto$opt_reduce.cc:134:opt_pmux$1128 }
+    New ctrl vector for $pmux cell $procmux$626: $auto$opt_reduce.cc:134:opt_pmux$1130
+    New ctrl vector for $pmux cell $procmux$764: { $auto$opt_reduce.cc:134:opt_pmux$1132 $procmux$1001_CMP $procmux$997_CMP }
+    New ctrl vector for $pmux cell $procmux$1077: { $procmux$1089_CMP $procmux$1081_CMP $procmux$1096_CMP $auto$opt_reduce.cc:134:opt_pmux$1134 }
+    New ctrl vector for $pmux cell $procmux$1026: $auto$opt_reduce.cc:134:opt_pmux$1136
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:128:opt_pmux$1129: { $procmux$1002_CMP $procmux$1001_CMP $procmux$998_CMP $procmux$997_CMP $procmux$996_CMP $procmux$995_CMP }
+  Optimizing cells in module \control_unit.
+  Optimizing cells in module \instruction_decoder.
+  Optimizing cells in module \program_counter.
+Performed a total of 14 changes.
+
+15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_core'.
+Finding identical cells in module `\writeback_mux'.
+Finding identical cells in module `\load_store_unit'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\next_pc_unit'.
+Finding identical cells in module `\branch_decision_unit'.
+Finding identical cells in module `\alu'.
+Finding identical cells in module `\alu_operand_select'.
+Finding identical cells in module `\immediate_generator'.
+Finding identical cells in module `\register_file'.
+Finding identical cells in module `\control_unit'.
+<suppressed ~21 debug messages>
+Finding identical cells in module `\instruction_decoder'.
+Finding identical cells in module `\program_counter'.
+Removed a total of 10 cells.
+
+15.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$1106 ($dff) from module riscv_core (D = $procmux$102_Y, Q = \halted, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1137 ($sdff) from module riscv_core (D = 1'1, Q = \halted).
+Adding SRST signal on $procdff$1107 ($dff) from module riscv_core (D = $procmux$97_Y, Q = \fault_code, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$1139 ($sdff) from module riscv_core (D = \current_fault, Q = \fault_code).
+Adding SRST signal on $procdff$1111 ($dff) from module program_counter (D = $procmux$1101_Y, Q = \pc, rval = 0).
+Adding EN signal on $auto$ff.cc:266:slice$1141 ($sdff) from module program_counter (D = $procmux$1101_Y, Q = \pc).
+
+15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_core..
+Finding unused cells or wires in module \writeback_mux..
+Finding unused cells or wires in module \load_store_unit..
+Finding unused cells or wires in module \next_pc_unit..
+Finding unused cells or wires in module \branch_decision_unit..
+Finding unused cells or wires in module \alu..
+Finding unused cells or wires in module \alu_operand_select..
+Finding unused cells or wires in module \immediate_generator..
+Finding unused cells or wires in module \register_file..
+Finding unused cells or wires in module \control_unit..
+Finding unused cells or wires in module \instruction_decoder..
+Finding unused cells or wires in module \program_counter..
+Removed 8 unused cells and 616 unused wires.
+<suppressed ~19 debug messages>
+
+15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu.
+Optimizing module alu_operand_select.
+Optimizing module branch_decision_unit.
+Optimizing module control_unit.
+Optimizing module immediate_generator.
+Optimizing module instruction_decoder.
+Optimizing module load_store_unit.
+Optimizing module next_pc_unit.
+Optimizing module program_counter.
+Optimizing module register_file.
+Optimizing module riscv_core.
+Optimizing module writeback_mux.
+
+15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \alu_operand_select..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \branch_decision_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \control_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \immediate_generator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \instruction_decoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \load_store_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \next_pc_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \program_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_file..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \riscv_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \writeback_mux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~39 debug messages>
+
+15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu.
+  Optimizing cells in module \alu_operand_select.
+  Optimizing cells in module \branch_decision_unit.
+  Optimizing cells in module \control_unit.
+    New ctrl vector for $pmux cell $procmux$974: { $auto$opt_reduce.cc:134:opt_pmux$1146 $auto$opt_reduce.cc:134:opt_pmux$1120 }
+  Optimizing cells in module \control_unit.
+  Optimizing cells in module \immediate_generator.
+  Optimizing cells in module \instruction_decoder.
+  Optimizing cells in module \load_store_unit.
+    New ctrl vector for $pmux cell $procmux$436: { $procmux$148_CMP $auto$opt_reduce.cc:134:opt_pmux$1148 }
+  Optimizing cells in module \load_store_unit.
+  Optimizing cells in module \next_pc_unit.
+  Optimizing cells in module \program_counter.
+  Optimizing cells in module \register_file.
+  Optimizing cells in module \riscv_core.
+  Optimizing cells in module \writeback_mux.
+Performed a total of 2 changes.
+
+15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu'.
+Finding identical cells in module `\alu_operand_select'.
+Finding identical cells in module `\branch_decision_unit'.
+Finding identical cells in module `\control_unit'.
+Finding identical cells in module `\immediate_generator'.
+Finding identical cells in module `\instruction_decoder'.
+Finding identical cells in module `\load_store_unit'.
+Finding identical cells in module `\next_pc_unit'.
+Finding identical cells in module `\program_counter'.
+Finding identical cells in module `\register_file'.
+Finding identical cells in module `\riscv_core'.
+Finding identical cells in module `\writeback_mux'.
+Removed a total of 0 cells.
+
+15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu..
+Finding unused cells or wires in module \alu_operand_select..
+Finding unused cells or wires in module \branch_decision_unit..
+Finding unused cells or wires in module \control_unit..
+Finding unused cells or wires in module \immediate_generator..
+Finding unused cells or wires in module \instruction_decoder..
+Finding unused cells or wires in module \load_store_unit..
+Finding unused cells or wires in module \next_pc_unit..
+Finding unused cells or wires in module \program_counter..
+Finding unused cells or wires in module \register_file..
+Finding unused cells or wires in module \riscv_core..
+Finding unused cells or wires in module \writeback_mux..
+
+15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu.
+Optimizing module alu_operand_select.
+Optimizing module branch_decision_unit.
+Optimizing module control_unit.
+Optimizing module immediate_generator.
+Optimizing module instruction_decoder.
+Optimizing module load_store_unit.
+Optimizing module next_pc_unit.
+Optimizing module program_counter.
+Optimizing module register_file.
+Optimizing module riscv_core.
+Optimizing module writeback_mux.
+
+15.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+15.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \alu_operand_select..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \branch_decision_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \control_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \immediate_generator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \instruction_decoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \load_store_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \next_pc_unit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \program_counter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_file..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \riscv_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \writeback_mux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~39 debug messages>
+
+15.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu.
+  Optimizing cells in module \alu_operand_select.
+  Optimizing cells in module \branch_decision_unit.
+  Optimizing cells in module \control_unit.
+  Optimizing cells in module \immediate_generator.
+  Optimizing cells in module \instruction_decoder.
+  Optimizing cells in module \load_store_unit.
+  Optimizing cells in module \next_pc_unit.
+  Optimizing cells in module \program_counter.
+  Optimizing cells in module \register_file.
+  Optimizing cells in module \riscv_core.
+  Optimizing cells in module \writeback_mux.
+Performed a total of 0 changes.
+
+15.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu'.
+Finding identical cells in module `\alu_operand_select'.
+Finding identical cells in module `\branch_decision_unit'.
+Finding identical cells in module `\control_unit'.
+Finding identical cells in module `\immediate_generator'.
+Finding identical cells in module `\instruction_decoder'.
+Finding identical cells in module `\load_store_unit'.
+Finding identical cells in module `\next_pc_unit'.
+Finding identical cells in module `\program_counter'.
+Finding identical cells in module `\register_file'.
+Finding identical cells in module `\riscv_core'.
+Finding identical cells in module `\writeback_mux'.
+Removed a total of 0 cells.
+
+15.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+15.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu..
+Finding unused cells or wires in module \alu_operand_select..
+Finding unused cells or wires in module \branch_decision_unit..
+Finding unused cells or wires in module \control_unit..
+Finding unused cells or wires in module \immediate_generator..
+Finding unused cells or wires in module \instruction_decoder..
+Finding unused cells or wires in module \load_store_unit..
+Finding unused cells or wires in module \next_pc_unit..
+Finding unused cells or wires in module \program_counter..
+Finding unused cells or wires in module \register_file..
+Finding unused cells or wires in module \riscv_core..
+Finding unused cells or wires in module \writeback_mux..
+
+15.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu.
+Optimizing module alu_operand_select.
+Optimizing module branch_decision_unit.
+Optimizing module control_unit.
+Optimizing module immediate_generator.
+Optimizing module instruction_decoder.
+Optimizing module load_store_unit.
+Optimizing module next_pc_unit.
+Optimizing module program_counter.
+Optimizing module register_file.
+Optimizing module riscv_core.
+Optimizing module writeback_mux.
+
+15.23. Finished OPT passes. (There is nothing left to do.)
+
+16. Executing CHECK pass (checking for obvious problems).
+Checking module alu...
+Checking module alu_operand_select...
+Checking module branch_decision_unit...
+Checking module control_unit...
+Checking module immediate_generator...
+Checking module instruction_decoder...
+Checking module load_store_unit...
+Checking module next_pc_unit...
+Checking module program_counter...
+Checking module register_file...
+Checking module riscv_core...
+Checking module writeback_mux...
+Found and reported 0 problems.
+
+17. Generating Graphviz representation of design.
+Writing dot description to `synthesis/riscv_core_architecture.dot'.
+Dumping module riscv_core to page 1.
+
+End of script. Logfile hash: 907ea5c68b, CPU: user 0.24s system 0.33s, MEM: 40.00 MB peak
+Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)
+Time spent: 22% 5x opt_expr (0 sec), 16% 24x read_verilog (0 sec), ...

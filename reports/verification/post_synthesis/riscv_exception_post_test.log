@@ -1,0 +1,176 @@
+VCD info: dumpfile simulation/post_synth/riscv_exception_post.vcd opened for output.
+
+==============================
+TEST: Illegal instruction
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000001
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000001
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned LW
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000003
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000003
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned LH
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000003
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000003
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned SW
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000003
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000003
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned SH
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000003
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000003
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned JAL
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000002
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000002
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned JALR
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000002
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000002
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+==============================
+TEST: Misaligned taken branch
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000002
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000002
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+
+TEST: Misaligned not-taken branch
+PASS: Processor not halted | value=00000000
+PASS: No fault | value=00000000
+PASS: Next instruction executed | value=00000063
+PASS: Normal PC progression | value=00000014
+
+TEST: Reset recovery
+
+==============================
+TEST: Fault before reset
+==============================
+PASS: Processor halted | value=00000001
+PASS: Correct fault code | value=00000001
+PASS: Faulting PC | value=0000000c
+PASS: Register x3 preserved | value=0000007b
+PASS: Memory preserved | value=deadbeef
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+PASS: Write strobes disabled | value=00000000
+PASS: All registers preserved | value=00000001
+PASS: PC remains halted | value=0000000c
+PASS: Fault code remains latched | value=00000001
+PASS: Register remains preserved | value=0000007b
+PASS: Memory remains preserved | value=deadbeef
+PASS: Reset clears halt | value=00000000
+PASS: Reset clears fault | value=00000000
+PASS: Reset clears PC | value=00000000
+PASS: Execution resumes | value=0000000c
+PASS: Register write resumes | value=0000007b
+
+==============================
+EXCEPTION VERIFICATION RESULTS
+==============================
+Passed : 126
+Failed : 0
+Total  : 126
+ALL TESTS PASSED
+tb/post_synth/riscv_exception_post_tb.sv:447: $finish called at 2080000 (1ps)

@@ -1,0 +1,45 @@
+VCD info: dumpfile simulation/post_synth/riscv_core_post.vcd opened for output.
+Cycle=1 PC=00000000 Instr=00a00093 ALU=0000000Z WB=0000000a
+Cycle=2 PC=00000004 Instr=01400113 ALU=0000001Z WB=00000014
+Cycle=3 PC=00000008 Instr=002081b3 ALU=0000001Z WB=0000001e
+Cycle=4 PC=0000000c Instr=40110233 ALU=0000000Z WB=0000000a
+Cycle=5 PC=00000010 Instr=0020f2b3 ALU=0000000Z WB=00000000
+Cycle=6 PC=00000014 Instr=0020e333 ALU=0000001Z WB=0000001e
+Cycle=7 PC=00000018 Instr=0020c3b3 ALU=0000001Z WB=0000001e
+Cycle=8 PC=0000001c Instr=00209413 ALU=0000002Z WB=00000028
+Cycle=9 PC=00000020 Instr=00302023 ALU=0000000Z WB=00000000
+Cycle=10 PC=00000024 Instr=00002483 ALU=0000000Z WB=0000001e
+Cycle=11 PC=00000028 Instr=00918463 ALU=0000000Z WB=00000000
+Cycle=12 PC=00000030 Instr=03700513 ALU=0000003Z WB=00000037
+Cycle=13 PC=00000034 Instr=ffffffff ALU=xxxxxxxX WB=xxxxxxxx
+==============================
+PROCESSOR VERIFICATION
+==============================
+PASS: x1 | value=0000000a
+PASS: x2 | value=00000014
+PASS: x3 | value=0000001e
+PASS: x4 | value=0000000a
+PASS: x5 | value=00000000
+PASS: x6 | value=0000001e
+PASS: x7 | value=0000001e
+PASS: x8 | value=00000028
+PASS: x9 | value=0000001e
+PASS: x10 | value=00000037
+PASS: Memory word 0 | value=0000001e
+PASS: Skipped instruction | value=00000000
+PASS: Halted | value=00000001
+PASS: Fault code | value=00000001
+PASS: Final PC | value=00000034
+PASS: Execution attempts | value=0000000d
+PASS: PC remains halted | value=00000034
+PASS: All registers preserved | value=00000001
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+==============================
+RISC-V CORE TEST RESULTS
+==============================
+Passed : 20
+Failed : 0
+Total  : 20
+ALL TESTS PASSED
+tb/post_synth/riscv_core_post_tb.sv:372: $finish called at 360000 (1ps)

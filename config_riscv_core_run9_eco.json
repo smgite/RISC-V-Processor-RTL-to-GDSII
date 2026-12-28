@@ -1,0 +1,43 @@
+{
+    "DESIGN_NAME": "riscv_core",
+    "VERILOG_FILES": [
+        "dir::rtl/alu.v",
+        "dir::rtl/alu_operand_select.v",
+        "dir::rtl/branch_decision_unit.v",
+        "dir::rtl/control_unit.v",
+        "dir::rtl/immediate_generator.v",
+        "dir::rtl/instruction_decoder.v",
+        "dir::rtl/load_store_unit.v",
+        "dir::rtl/next_pc_unit.v",
+        "dir::rtl/program_counter.v",
+        "dir::rtl/register_file.v",
+        "dir::rtl/writeback_mux.v",
+        "dir::rtl/riscv_core.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 33.333,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        600,
+        600
+    ],
+    "PNR_SDC_FILE": "dir::constraints/riscv_core_run9.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints/riscv_core_run9.sdc",
+    "RUN_ANTENNA_REPAIR": true,
+    "RUN_HEURISTIC_DIODE_INSERTION": true,
+    "HEURISTIC_ANTENNA_THRESHOLD": 300,
+    "GRT_ANTENNA_ITERS": 20,
+    "GRT_ANTENNA_MARGIN": 40,
+    "RUN_POST_CTS_RESIZER_TIMING": true,
+    "RUN_POST_GRT_RESIZER_TIMING": false,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "SYNTH_STRATEGY": "AREA 0",
+    "SYNTH_ABC_BUFFERING": true,
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 20,
+    "GRT_DESIGN_REPAIR_RUN_GRT": true,
+    "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 100
+}

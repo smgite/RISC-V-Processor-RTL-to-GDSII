@@ -1,0 +1,16 @@
+=======================================================
+COMPLETE POST-SYNTHESIS PROCESSOR REGRESSION
+=======================================================
+riscv_core                PASS= 20 FAIL=0
+riscv_arithmetic          PASS= 29 FAIL=0
+riscv_branch              PASS= 17 FAIL=0
+riscv_jump_upper          PASS= 15 FAIL=0
+riscv_memory              PASS= 30 FAIL=0
+riscv_exception           PASS=126 FAIL=0
+=======================================================
+Test suites   : 6
+Passed checks : 237
+Failed checks : 0
+Total checks  : 237
+ALL POST-SYNTHESIS REGRESSION TESTS PASSED
+=======================================================

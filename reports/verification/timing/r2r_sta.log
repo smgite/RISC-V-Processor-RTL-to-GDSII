@@ -1,0 +1,120 @@
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 10991, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_TAPCELL_ROW_0_424.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 48105, module sky130_ef_sc_hd__decap_12 not found. Creating black box for FILLER_0_3.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 48107, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_27.
+Warning: /home/smgpurple/riscv_asic/processor/riscv_core_final/nl/riscv_core.nl.v line 51561, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_25_390.
+===== CLOCK VERIFICATION =====
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                 33.33        0.00     16.67
+===== TIMING COVERAGE =====
+Warning: There are 2 unconstrained endpoints.
+  mem_addr[0]
+  mem_addr[1]
+===== REGISTER OUTPUT PINS =====
+Count: 1028
+===== REGISTER DATA PINS =====
+Count: 1028
+===== REGISTER TO REGISTER SETUP =====
+Startpoint: _12484_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _12296_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   1.43    1.43   clock network delay (propagated)
+   0.00    1.43 ^ _12484_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.61    2.04 v _12484_/Q (sky130_fd_sc_hd__dfxtp_1)
+   1.17    3.22 v _07409_/X (sky130_fd_sc_hd__mux4_1)
+   0.71    3.93 v _07410_/X (sky130_fd_sc_hd__mux2_1)
+   0.44    4.37 v _07411_/X (sky130_fd_sc_hd__a22o_1)
+   0.69    5.06 v _07423_/X (sky130_fd_sc_hd__a211o_1)
+   0.30    5.35 v wire1330/X (sky130_fd_sc_hd__buf_1)
+   0.30    5.66 v wire1329/X (sky130_fd_sc_hd__clkbuf_2)
+   0.33    5.99 v wire1328/X (sky130_fd_sc_hd__buf_1)
+   0.39    6.38 v wire1327/X (sky130_fd_sc_hd__buf_1)
+   0.53    6.90 ^ _07424_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.47    7.38 ^ _07425_/X (sky130_fd_sc_hd__a31o_1)
+   0.41    7.78 ^ wire1114/X (sky130_fd_sc_hd__buf_1)
+   0.41    8.19 ^ wire1113/X (sky130_fd_sc_hd__clkbuf_2)
+   0.52    8.71 v _07448_/X (sky130_fd_sc_hd__and2b_1)
+   0.37    9.08 v _07449_/X (sky130_fd_sc_hd__a21o_1)
+   0.42    9.49 v _07501_/X (sky130_fd_sc_hd__a21o_1)
+   0.52   10.02 ^ _07558_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.35   10.37 v _07618_/Y (sky130_fd_sc_hd__o21bai_2)
+   0.41   10.78 v _07679_/X (sky130_fd_sc_hd__a21o_1)
+   0.61   11.40 v _07788_/X (sky130_fd_sc_hd__a211o_1)
+   0.86   12.25 v _07796_/X (sky130_fd_sc_hd__a2111o_1)
+   0.53   12.79 v _08007_/X (sky130_fd_sc_hd__a21o_1)
+   0.50   13.28 v _08020_/X (sky130_fd_sc_hd__a21o_1)
+   0.69   13.98 ^ _08027_/Y (sky130_fd_sc_hd__a2111oi_1)
+   0.46   14.44 ^ wire917/X (sky130_fd_sc_hd__buf_1)
+   0.44   14.88 ^ _08028_/X (sky130_fd_sc_hd__o32a_2)
+   0.17   15.05 v _08135_/Y (sky130_fd_sc_hd__o31ai_2)
+   0.36   15.41 v max_length900/X (sky130_fd_sc_hd__clkbuf_2)
+   0.32   15.74 ^ _08236_/Y (sky130_fd_sc_hd__o21ai_1)
+   0.41   16.15 ^ _08240_/X (sky130_fd_sc_hd__a21o_2)
+   1.10   17.24 v _08359_/X (sky130_fd_sc_hd__or4b_4)
+   0.30   17.54 v _08360_/X (sky130_fd_sc_hd__buf_6)
+   0.27   17.81 v max_length848/X (sky130_fd_sc_hd__clkbuf_2)
+   1.78   19.60 v _09844_/X (sky130_fd_sc_hd__or4_2)
+   0.45   20.04 v wire788/X (sky130_fd_sc_hd__clkbuf_2)
+   0.30   20.34 v _09845_/X (sky130_fd_sc_hd__clkbuf_1)
+   0.30   20.64 v wire592/X (sky130_fd_sc_hd__clkbuf_1)
+   0.34   20.98 v max_length591/X (sky130_fd_sc_hd__clkbuf_2)
+   0.46   21.44 v wire590/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+   0.31   21.75 v wire589/X (sky130_fd_sc_hd__buf_1)
+   0.35   22.10 v wire588/X (sky130_fd_sc_hd__clkbuf_2)
+   0.47   22.58 v wire587/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+   0.75   23.33 v _09854_/X (sky130_fd_sc_hd__mux2_1)
+   0.17   23.50 v _09855_/X (sky130_fd_sc_hd__clkbuf_1)
+   0.00   23.50 v _12296_/D (sky130_fd_sc_hd__dfxtp_1)
+          23.50   data arrival time
+
+  33.33   33.33   clock core_clk (rise edge)
+   1.43   34.77   clock network delay (propagated)
+  -0.25   34.52   clock uncertainty
+   0.00   34.52   clock reconvergence pessimism
+          34.52 ^ _12296_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.25   34.27   library setup time
+          34.27   data required time
+---------------------------------------------------------
+          34.27   data required time
+         -23.50   data arrival time
+---------------------------------------------------------
+          10.76   slack (MET)
+
+
+===== REGISTER TO REGISTER HOLD =====
+Startpoint: _12619_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _12619_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   1.43    1.43   clock network delay (propagated)
+   0.00    1.43 ^ _12619_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.69    2.12 ^ _12619_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.25    2.37 ^ _10580_/X (sky130_fd_sc_hd__mux2_1)
+   0.14    2.51 ^ _10581_/X (sky130_fd_sc_hd__clkbuf_1)
+   0.00    2.51 ^ _12619_/D (sky130_fd_sc_hd__dfxtp_1)
+           2.51   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   1.43    1.43   clock network delay (propagated)
+   0.25    1.68   clock uncertainty
+   0.00    1.68   clock reconvergence pessimism
+           1.68 ^ _12619_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.06    1.62   library hold time
+           1.62   data required time
+---------------------------------------------------------
+           1.62   data required time
+          -2.51   data arrival time
+---------------------------------------------------------
+           0.89   slack (MET)
+
+
+===== R2R AUDIT COMPLETE =====

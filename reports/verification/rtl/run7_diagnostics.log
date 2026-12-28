@@ -1,0 +1,143 @@
+========== FINAL METRICS ==========
+timing__setup__ws                                      : 1.0884182752040896
+timing__hold__ws                                       : 0.08419726265623753
+timing__setup_vio__count                               : 0
+timing__hold_vio__count                                : 0
+design__max_slew_violation__count                      : 653
+design__max_cap_violation__count                       : 0
+design__max_fanout_violation__count                    : 0
+antenna__violating__nets                               : 6
+design__instance__area                                 : 106456
+design__instance__count                                : 18950
+power__total                                           : 0.005774819292128086
+========== ANTENNA REPORTS ==========
+runs/RISCV_CORE_RUN7/48-openroad-checkantennas-1/reports/antenna_summary.rpt
+┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ P / R ┃ Partial ┃ Required ┃ Net     ┃ Pin        ┃ Layer ┃
+┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│ 1.49  │ 594.67  │ 400.00   │ _04464_ │ _09587_/A0 │ met1  │
+│ 1.38  │ 552.67  │ 400.00   │ _01786_ │ _06789_/B  │ met1  │
+│ 1.35  │ 541.78  │ 400.00   │ _02091_ │ _08211_/B  │ met1  │
+│ 1.22  │ 487.44  │ 400.00   │ _04477_ │ _10405_/A0 │ met1  │
+│ 1.19  │ 477.09  │ 400.00   │ _02611_ │ _07614_/A  │ met1  │
+│ 1.09  │ 434.61  │ 400.00   │ _02816_ │ _08212_/B  │ met1  │
+└───────┴─────────┴──────────┴─────────┴────────────┴───────┘
+runs/RISCV_CORE_RUN7/43-openroad-repairantennas/2-openroad-checkantennas/reports/antenna_summary.rpt
+┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━┓
+┃ P / R ┃ Partial ┃ Required ┃ Net     ┃ Pin       ┃ Layer ┃
+┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━┩
+│ 1.20  │ 478.83  │ 400.00   │ _02611_ │ _07614_/A │ met1  │
+└───────┴─────────┴──────────┴─────────┴───────────┴───────┘
+runs/RISCV_CORE_RUN7/39-openroad-checkantennas/reports/antenna_summary.rpt
+┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ P / R ┃ Partial ┃ Required ┃ Net     ┃ Pin            ┃ Layer ┃
+┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ 3.71  │ 1482.28 │ 400.00   │ _01234_ │ _07937_/A      │ met1  │
+│ 2.40  │ 961.14  │ 400.00   │ _01208_ │ _07700_/B2     │ met1  │
+│ 2.24  │ 896.68  │ 400.00   │ net108  │ output108/A    │ met3  │
+│ 2.22  │ 889.61  │ 400.00   │ _01274_ │ _06865_/A      │ met1  │
+│ 2.13  │ 852.07  │ 400.00   │ net17   │ _06539_/A1     │ met3  │
+│ 1.91  │ 762.86  │ 400.00   │ net132  │ output132/A    │ met3  │
+│ 1.80  │ 718.06  │ 400.00   │ _01816_ │ _06940_/A      │ met1  │
+│ 1.80  │ 718.06  │ 400.00   │ _01816_ │ _06943_/A      │ met1  │
+│ 1.77  │ 709.90  │ 400.00   │ _02939_ │ _07943_/A0     │ met3  │
+│ 1.77  │ 709.90  │ 400.00   │ _02997_ │ _08001_/A0     │ met3  │
+│ 1.69  │ 675.10  │ 400.00   │ clk     │ clkbuf_0_clk/A │ met4  │
+│ 1.57  │ 629.04  │ 400.00   │ _02779_ │ _07784_/A2     │ met3  │
+│ 1.57  │ 626.23  │ 400.00   │ _04393_ │ _09623_/A      │ met1  │
+│ 1.57  │ 626.23  │ 400.00   │ _04393_ │ _12052_/A1     │ met1  │
+│ 1.55  │ 618.67  │ 400.00   │ net175  │ _06639_/A      │ met1  │
+│ 1.39  │ 555.77  │ 400.00   │ _01135_ │ _07979_/A      │ met1  │
+│ 1.35  │ 541.86  │ 400.00   │ _04810_ │ _11202_/A1     │ met1  │
+│ 1.35  │ 539.83  │ 400.00   │ _04126_ │ _09197_/B2     │ met3  │
+│ 1.35  │ 538.19  │ 400.00   │ _01231_ │ _07757_/A1     │ met1  │
+│ 1.33  │ 530.62  │ 400.00   │ _04838_ │ _10253_/S      │ met1  │
+│ 1.30  │ 518.78  │ 400.00   │ _04493_ │ _10421_/A0     │ met1  │
+│ 1.28  │ 512.50  │ 400.00   │ _01908_ │ _06916_/A0     │ met1  │
+│ 1.28  │ 511.81  │ 400.00   │ _01194_ │ _06345_/A1     │ met1  │
+│ 1.22  │ 487.68  │ 400.00   │ _04780_ │ _10163_/S      │ met1  │
+│ 1.22  │ 487.51  │ 400.00   │ _04900_ │ _10373_/S      │ met1  │
+│ 1.22  │ 486.01  │ 400.00   │ _04611_ │ _09860_/S      │ met1  │
+│ 1.20  │ 478.83  │ 400.00   │ _02611_ │ _07614_/A      │ met1  │
+│ 1.20  │ 478.74  │ 400.00   │ net11   │ _06915_/A1     │ met1  │
+│ 1.17  │ 467.58  │ 400.00   │ _04192_ │ _09555_/A      │ met1  │
+│ 1.17  │ 467.18  │ 400.00   │ _04669_ │ _09956_/S      │ met1  │
+│ 1.17  │ 466.85  │ 400.00   │ _04684_ │ _09997_/S      │ met1  │
+│ 1.14  │ 456.15  │ 400.00   │ net71   │ output71/A     │ met1  │
+│ 1.14  │ 455.37  │ 400.00   │ net16   │ _07153_/C1     │ met1  │
+│ 1.14  │ 455.23  │ 400.00   │ _01247_ │ _07821_/B1     │ met1  │
+│ 1.13  │ 452.53  │ 400.00   │ net95   │ output95/A     │ met1  │
+│ 1.13  │ 451.88  │ 400.00   │ _04331_ │ _09422_/A      │ met3  │
+│ 1.13  │ 451.88  │ 400.00   │ _04331_ │ _09598_/A      │ met3  │
+│ 1.13  │ 451.88  │ 400.00   │ _04331_ │ _10251_/A      │ met3  │
+│ 1.13  │ 451.88  │ 400.00   │ _04331_ │ _12036_/A1     │ met3  │
+│ 1.12  │ 449.01  │ 400.00   │ _01066_ │ _09446_/A      │ met1  │
+│ 1.12  │ 448.47  │ 400.00   │ _05415_ │ _11336_/S      │ met1  │
+│ 1.12  │ 446.81  │ 400.00   │ _02885_ │ _08292_/A1_N   │ met1  │
+│ 1.12  │ 446.40  │ 400.00   │ _04596_ │ _09819_/S      │ met1  │
+│ 1.10  │ 439.77  │ 400.00   │ net101  │ output101/A    │ met1  │
+│ 1.08  │ 434.00  │ 400.00   │ net100  │ output100/A    │ met1  │
+│ 1.08  │ 432.93  │ 400.00   │ _01256_ │ _06841_/A1     │ met1  │
+│ 1.07  │ 428.97  │ 400.00   │ net130  │ _09295_/A      │ met1  │
+│ 1.05  │ 421.17  │ 400.00   │ _01171_ │ _07530_/B1     │ met1  │
+│ 1.05  │ 418.61  │ 400.00   │ net98   │ output98/A     │ met1  │
+│ 1.05  │ 418.59  │ 400.00   │ net75   │ output75/A     │ met1  │
+│ 1.04  │ 416.25  │ 400.00   │ _01142_ │ _07834_/A1_N   │ met1  │
+│ 1.03  │ 414.00  │ 400.00   │ _01432_ │ _07762_/B1     │ met1  │
+│ 1.03  │ 413.89  │ 400.00   │ net76   │ output76/A     │ met1  │
+│ 1.03  │ 413.01  │ 400.00   │ _04333_ │ _09477_/S      │ met1  │
+│ 1.02  │ 406.01  │ 400.00   │ _01172_ │ _07166_/A      │ met3  │
+│ 1.02  │ 406.01  │ 400.00   │ _03131_ │ _08134_/B1     │ met3  │
+│ 1.00  │ 401.56  │ 400.00   │ _01191_ │ _06874_/A      │ met1  │
+│ 1.00  │ 401.56  │ 400.00   │ _01191_ │ _07751_/A      │ met1  │
+└───────┴─────────┴──────────┴─────────┴────────────────┴───────┘
+========== SLEW REPORTS ==========
+12:Fanout         Cap        Slew       Delay        Time   Description
+139: report_check_types -max_slew -max_cap -max_fanout -violators
+143:max slew
+145:Pin                                        Limit        Slew       Slack
+987:max slew violation count 653
+========== AVAILABLE STA REPORTS ==========
+_env_ThreadPoolExecutor-4_7.tcl
+checks.rpt
+clock.rpt
+filter_unannotated.log
+filter_unannotated.process_stats.json
+filter_unannotated_metrics.json
+max.rpt
+min.rpt
+power.rpt
+riscv_core__max_ss_100C_1v60.lib
+riscv_core__max_ss_100C_1v60.sdf
+skew.max.rpt
+skew.min.rpt
+sta.log
+sta.process_stats.json
+tns.max.rpt
+tns.min.rpt
+unpropagated.rpt
+violator_list.rpt
+wns.max.rpt
+wns.min.rpt
+ws.max.rpt
+ws.min.rpt
+========== FINAL NETLISTS ==========
+runs/RISCV_CORE_RUN7/final/pnl/riscv_core.pnl.v
+runs/RISCV_CORE_RUN7/final/nl/riscv_core.nl.v
+========== LINT WARNINGS ==========
+%Warning-UNUSEDSIGNAL: /home/smgpurple/riscv_asic/processor/rtl/riscv_core.v:78:10: Signal is not used: 'alu_zero'
+%Warning-UNUSEDSIGNAL: /home/smgpurple/riscv_asic/processor/rtl/immediate_generator.v:3:23: Bits of signal are not used: 'instr'[6:0]
+%Warning-UNUSEDSIGNAL: /home/smgpurple/riscv_asic/processor/rtl/load_store_unit.v:21:17: Bits of signal are not used: 'shifted_rdata'[31:16]
+%Warning-UNUSEDSIGNAL: /home/smgpurple/riscv_asic/processor/rtl/next_pc_unit.v:16:17: Bits of signal are not used: 'jalr_sum'[0]
+========== TIMING COVERAGE ==========
+Warning: There are 2 unconstrained endpoints.
+  mem_addr[0]
+  mem_addr[1]
+%OL_END_REPORT
+%OL_CREATE_REPORT power.rpt
+
+===========================================================================
+ report_power
+============================================================================
+======================= max_ss_100C_1v60 Corner ===================================
+

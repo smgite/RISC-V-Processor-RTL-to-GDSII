@@ -1,0 +1,178 @@
+========== TIMING METRICS ==========
+clock__skew__worst_hold: -0.25
+clock__skew__worst_hold__corner:nom_ff_n40C_1v95: -0.25
+clock__skew__worst_hold__corner:nom_ss_100C_1v60: -0.25
+clock__skew__worst_hold__corner:nom_tt_025C_1v80: -0.25
+clock__skew__worst_setup: 0.25
+clock__skew__worst_setup__corner:nom_ff_n40C_1v95: 0.25
+clock__skew__worst_setup__corner:nom_ss_100C_1v60: 0.25
+clock__skew__worst_setup__corner:nom_tt_025C_1v80: 0.25
+design__max_cap_violation__count: 10
+design__max_cap_violation__count__corner:nom_ff_n40C_1v95: 1
+design__max_cap_violation__count__corner:nom_ss_100C_1v60: 10
+design__max_cap_violation__count__corner:nom_tt_025C_1v80: 3
+design__max_fanout_violation__count: 0
+design__max_fanout_violation__count__corner:nom_ff_n40C_1v95: 0
+design__max_fanout_violation__count__corner:nom_ss_100C_1v60: 0
+design__max_fanout_violation__count__corner:nom_tt_025C_1v80: 0
+design__max_slew_violation__count: 494
+design__max_slew_violation__count__corner:nom_ff_n40C_1v95: 59
+design__max_slew_violation__count__corner:nom_ss_100C_1v60: 494
+design__max_slew_violation__count__corner:nom_tt_025C_1v80: 266
+timing__hold__tns: -0.6755535766446372
+timing__hold__tns__corner:nom_ff_n40C_1v95: -0.6755535766446372
+timing__hold__tns__corner:nom_ss_100C_1v60: -0.1305673106589518
+timing__hold__tns__corner:nom_tt_025C_1v80: -0.30718983781750575
+timing__hold__wns: -0.2022596036792348
+timing__hold__wns__corner:nom_ff_n40C_1v95: -0.2022596036792348
+timing__hold__wns__corner:nom_ss_100C_1v60: -0.06647813737655846
+timing__hold__wns__corner:nom_tt_025C_1v80: -0.15455874517705226
+timing__hold__ws: -0.2022596036792348
+timing__hold__ws__corner:nom_ff_n40C_1v95: -0.2022596036792348
+timing__hold__ws__corner:nom_ss_100C_1v60: -0.06647813737655846
+timing__hold__ws__corner:nom_tt_025C_1v80: -0.15455874517705226
+timing__hold_r2r__ws: 0.017952
+timing__hold_r2r__ws__corner:nom_ff_n40C_1v95: 0.017952
+timing__hold_r2r__ws__corner:nom_ss_100C_1v60: 0.650018
+timing__hold_r2r__ws__corner:nom_tt_025C_1v80: 0.1848
+timing__hold_r2r_vio__count: 0
+timing__hold_r2r_vio__count__corner:nom_ff_n40C_1v95: 0
+timing__hold_r2r_vio__count__corner:nom_ss_100C_1v60: 0
+timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+timing__hold_vio__count: 10
+timing__hold_vio__count__corner:nom_ff_n40C_1v95: 6
+timing__hold_vio__count__corner:nom_ss_100C_1v60: 2
+timing__hold_vio__count__corner:nom_tt_025C_1v80: 2
+timing__setup__tns: -2240.914973012143
+timing__setup__tns__corner:nom_ff_n40C_1v95: 0
+timing__setup__tns__corner:nom_ss_100C_1v60: -2240.914973012143
+timing__setup__tns__corner:nom_tt_025C_1v80: 0
+timing__setup__wns: -3.5292587629073147
+timing__setup__wns__corner:nom_ff_n40C_1v95: 0
+timing__setup__wns__corner:nom_ss_100C_1v60: -3.5292587629073147
+timing__setup__wns__corner:nom_tt_025C_1v80: 0
+timing__setup__ws: -3.5292587629073147
+timing__setup__ws__corner:nom_ff_n40C_1v95: 10.053258066131324
+timing__setup__ws__corner:nom_ss_100C_1v60: -3.5292587629073147
+timing__setup__ws__corner:nom_tt_025C_1v80: 6.2637043991145305
+timing__setup_r2r__ws: inf
+timing__setup_r2r__ws__corner:nom_ff_n40C_1v95: inf
+timing__setup_r2r__ws__corner:nom_ss_100C_1v60: inf
+timing__setup_r2r__ws__corner:nom_tt_025C_1v80: inf
+timing__setup_r2r_vio__count: 0
+timing__setup_r2r_vio__count__corner:nom_ff_n40C_1v95: 0
+timing__setup_r2r_vio__count__corner:nom_ss_100C_1v60: 0
+timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+timing__setup_vio__count: 1053
+timing__setup_vio__count__corner:nom_ff_n40C_1v95: 0
+timing__setup_vio__count__corner:nom_ss_100C_1v60: 1053
+timing__setup_vio__count__corner:nom_tt_025C_1v80: 0
+========== SDC FILE ==========
+# RISC-V Processor Timing Constraints - Run 2
+
+create_clock -name core_clk -period 20.000 [get_ports clk]
+
+set_clock_uncertainty 0.250 [get_clocks core_clk]
+
+# Select only actual data input ports
+set data_inputs [get_ports {rst instr[*] mem_rdata[*]}]
+
+set_input_delay -clock core_clk -max 2.000 $data_inputs
+set_input_delay -clock core_clk -min 0.000 $data_inputs
+
+set_input_transition 0.150 $data_inputs
+
+set_output_delay -clock core_clk -max 2.000 [all_outputs]
+set_output_delay -clock core_clk -min 0.000 [all_outputs]
+
+set_load 0.050 [all_outputs]
+========== SYNTHESIS CONFIG ==========
+113:    "SYNTH_DRIVING_CELL": "sky130_fd_sc_hd__inv_2/Y",
+114:    "SYNTH_CLK_DRIVING_CELL": null,
+132:    "CLOCK_PERIOD": 20,
+133:    "CLOCK_PORT": "clk",
+212:    "SYNTH_STRATEGY": "AREA 0",
+========== ABC CONSTRAINTS ==========
+set_driving_cell sky130_fd_sc_hd__inv_2/Y
+set_load 33.442
+========== STA WARNINGS ==========
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/sta.log:132471:report_checks -unconstrained
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/sta.log:138492:check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/sta.log:138494:Warning: There are 2 unconstrained endpoints.
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/sta.log:132903:report_checks -unconstrained
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/sta.log:139467:check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/sta.log:139469:Warning: There are 2 unconstrained endpoints.
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/sta.log:132646:report_checks -unconstrained
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/sta.log:138876:check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/sta.log:138878:Warning: There are 2 unconstrained endpoints.
+========== TIMING REPORT FILES ==========
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/COMMANDS
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/config.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/_env_ThreadPoolExecutor-2_2.tcl
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/checks.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/clock.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/power.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/riscv_core__nom_ff_n40C_1v95.sdf
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/skew.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/skew.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/sta.log
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/sta.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/tns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/tns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/unpropagated.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/violator_list.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/wns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/wns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/ws.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ff_n40C_1v95/ws.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/_env_ThreadPoolExecutor-2_1.tcl
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/checks.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/clock.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/power.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/riscv_core__nom_ss_100C_1v60.sdf
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/skew.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/skew.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/sta.log
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/sta.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/tns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/tns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/unpropagated.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/violator_list.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/wns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/wns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/ws.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_ss_100C_1v60/ws.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/_env_ThreadPoolExecutor-2_0.tcl
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/checks.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/clock.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/power.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/riscv_core__nom_tt_025C_1v80.sdf
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/skew.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/skew.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/sta.log
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/sta.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/tns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/tns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/unpropagated.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/violator_list.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/wns.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/wns.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/ws.max.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/nom_tt_025C_1v80/ws.min.rpt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/runtime.txt
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/state_in.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/state_out.json
+runs/RISCV_CORE_RUN2_TEST/36-openroad-staprepnr/summary.rpt
+========== LINT FILES ==========
+runs/RISCV_CORE_RUN2_TEST/01-verilator-lint/verilator-lint.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/01-verilator-lint/verilator-lint.log
+runs/RISCV_CORE_RUN2_TEST/13-verilator-lint/verilator-lint.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/13-verilator-lint/verilator-lint.log
+runs/RISCV_CORE_RUN2_TEST/25-verilator-lint/verilator-lint.process_stats.json
+runs/RISCV_CORE_RUN2_TEST/25-verilator-lint/verilator-lint.log

@@ -1,0 +1,35 @@
+VCD info: dumpfile simulation/riscv_jump_upper.vcd opened for output.
+Cycle=1 PC=00000000 Instr=123450b7 ALU=12345000 WB=12345000
+Cycle=2 PC=00000004 Instr=00001117 ALU=00001004 WB=00001004
+Cycle=3 PC=00000008 Instr=008001ef ALU=00000010 WB=0000000c
+Cycle=4 PC=00000010 Instr=02100213 ALU=00000021 WB=00000021
+Cycle=5 PC=00000014 Instr=000202e7 ALU=00000021 WB=00000018
+Cycle=6 PC=00000020 Instr=06300013 ALU=00000063 WB=00000063
+Cycle=7 PC=00000024 Instr=00700313 ALU=00000007 WB=00000007
+Cycle=8 PC=00000028 Instr=ffffffff ALU=xxxxxxxx WB=xxxxxxxx
+==============================
+PROCESSOR VERIFICATION
+==============================
+PASS: LUI x1 | value=12345000
+PASS: AUIPC x2 | value=00001004
+PASS: JAL link x3 | value=0000000c
+PASS: JALR source x4 | value=00000021
+PASS: JALR link x5 | value=00000018
+PASS: x0 protection via x6 | value=00000007
+PASS: Skipped instructions | value=00000000
+PASS: Halted | value=00000001
+PASS: Fault code | value=00000001
+PASS: Final PC | value=00000028
+PASS: Execution attempts | value=00000008
+PASS: PC remains halted | value=00000028
+PASS: Register write disabled | value=00000000
+PASS: Memory request disabled | value=00000000
+PASS: Memory write disabled | value=00000000
+==============================
+JUMP AND UPPER IMMEDIATE TEST RESULTS
+==============================
+Passed : 15
+Failed : 0
+Total  : 15
+ALL TESTS PASSED
+tb/riscv_jump_upper_tb.sv:265: $finish called at 260000 (1ps)
